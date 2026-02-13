@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Be My Valentine 💖</title>
+<style>
+  body {
+    font-family: 'Segoe UI', sans-serif;
+    background: linear-gradient(to bottom, #ffe6f0, #fff0f5);
+    color: #333;
+    text-align: center;
+    padding: 20px;
+    overflow-x: hidden;
+    position: relative;
+  }
+
+  h1, h2 {
+    color: #ff3366;
+    text-shadow: 1px 1px 2px #ff99cc;
+  }
+
+  .letter {
+    background: #fff0f5;
+    border: 2px solid #ff99cc;
+    border-radius: 15px;
+    padding: 20px;
+    margin: 20px auto;
+    max-width: 600px;
+    font-size: 18px;
+    box-shadow: 2px 2px 15px rgba(255, 51, 102, 0.3);
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 1s ease;
+  }
+
+  #songs iframe {
+    margin: 10px;
+    border-radius: 10px;
+    width: 300px;
+    height: 80px;
+  }
+
+  footer {
+    margin-top: 40px;
+    color: #ff3366;
+    font-size: 20px;
+    font-weight: bold;
+  }
+
+  /* Floating hearts */
+  .heart {
+    position: absolute;
+    font-size: 20px;
+    color: #ff3366;
+    animation: float 5s linear infinite;
+  }
+
+  @keyframes float {
+    0% { transform: translateY(0) translateX(0); opacity: 1; }
+    100% { transform: translateY(-800px) translateX(50px); opacity: 0; }
+  }
+
+  /* Teddy GIFs */
+  .teddy-container {
+    display: flex;
+    justify-content: center;
+    margin: 30px 0;
+    gap: 20px;
+    flex-wrap: wrap;
+  }
+
+  .teddy-container img {
+    width: 150px;
+    height: auto;
+    border-radius: 20px;
+    box-shadow: 2px 2px 10px rgba(255,0,102,0.3);
+  }
+
+  /* Big I LOVE YOU */
+  .love-text {
+    font-size: 60px;
+    color: #ff3366;
+    font-weight: bold;
+    text-shadow: 2px 2px 8px #ff99cc;
+    margin: 20px 0;
+    animation: pulse 1.5s infinite;
+  }
+
+  @keyframes pulse {
+    0% { transform: scale(1); }
+    50% { transform: scale(1.1); }
+    100% { transform: scale(1); }
+  }
+</style>
+</head>
+<body>
+
+<header>
+  <h1>💌 To Abhii from Bavi 💌</h1>
+</header>
+
+<section id="letters">
+  <h2>My Love Letters</h2>
+  <div class="letter">
+    “Naa enna solradhu nu theriyala… Love you Baby 🫶… Love you soo much Abii ma 💓😍…”
+  </div>
+  <div class="letter">
+    “Naa unna paathukuren… I love You… Love you sooo much!!! Ummaah!! 💋❤️”
+  </div>
+  <div class="letter">
+    “Unakaaga ini eppodhum naan irupen 💨🥺… Oru tight hug kedaikumaa?…”
+  </div>
+</section>
+
+<section id="songs">
+  <h2>Our Favourite Songs 🎵</h2>
+  <iframe src="https://www.youtube.com/embed/ckwRhLE9_LY?controls=1" title="Mudhal Nee Mudivum Nee"></iframe>
+  <iframe src="https://www.youtube.com/embed/tQoqSJWuzNc?controls=1" title="Life of Pazham"></iframe>
+  <iframe src="https://www.youtube.com/embed/RRcgFtBgIyU?controls=1" title="Oorum Blood"></iframe>
+  <iframe src="https://www.youtube.com/embed/rrIDSPjRRG0?controls=1" title="Munbe Vaa"></iframe>
+  <p style="font-size:14px;color:#555;">(Kannazhaga song to be added)</p>
+</section>
+
+<!-- Teddy GIF animations -->
+<div class="teddy-container">
+  <img src="https://media.giphy.com/media/l41lFw057lAJQMwg0/giphy.gif" alt="Teddy Hugging">
+  <img src="https://media.giphy.com/media/3oEjI6SIIHBdRxXI40/giphy.gif" alt="Teddy Kissing">
+</div>
+
+<!-- Big I LOVE YOU -->
+<div class="love-text">I LOVE YOU ❤️</div>
+
+<footer>
+  💖 Love you sooo much, Abii! 💖
+</footer>
+
+<script>
+  const letters = document.querySelectorAll('.letter');
+  letters.forEach((letter, i) => {
+    setTimeout(() => {
+      letter.style.opacity = 1;
+      letter.style.transform = "translateY(0)";
+    }, i * 1500);
+  });
+
+  function createHeart() {
+    const heart = document.createElement('div');
+    heart.className = 'heart';
+    heart.textContent = '❤️';
+    heart.style.left = Math.random() * window.innerWidth + 'px';
+    heart.style.fontSize = (10 + Math.random() * 20) + 'px';
+    document.body.appendChild(heart);
+    setTimeout(() => heart.remove(), 5000);
+  }
+  setInterval(createHeart, 500);
+</script>
+</body>
+</html>
